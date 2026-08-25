@@ -34,7 +34,7 @@ quit;
 title;
 ods pdf close;
 
-ods output CovTest = CovarianceMatrices /*Save covariance matrices from PRINT*/
+ods output TestCov = CovarianceMatrices /*Save covariance matrices from PRINT*/
            TestAnova = TestResults;     /*Save test results from TEST*/
 proc reg data = st430.AdSalesRev plots = none;
     SLR: model rev = ad;
